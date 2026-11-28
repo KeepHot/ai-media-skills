@@ -1,6 +1,9 @@
-# AI Media Skills
+# AI Media Skills · 个人 Skill 门户
 
-一套面向 **AI 自媒体全流程** 的私有 Agent Skills 仓库，覆盖从 **选题策划 → 内容创作 → 视觉封面 → 多平台分发 → 数据复盘** 的标准化工作流。
+一套面向 **AI 自媒体全流程与个人效率** 的 Agent Skills 分类门户与私有仓库：既内置本地可直接调用的 Skills，也按分类收纳全网高星 GitHub Skills，支持通过静态门户页面按分类检索与一键复制安装命令。
+
+- **在线门户（开启 GitHub Pages 后访问）**：`https://keephot.github.io/ai-media-skills/`
+- **门户数据源**：[data/skills.json](data/skills.json)（10 个分类、74 条 Skill 记录）
 
 ## 目录结构
 

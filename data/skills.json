@@ -1,0 +1,1132 @@
+{
+  "title": "My Skill Portal",
+  "subtitle": "个人 AI Agent Skills 分类门户",
+  "updatedAt": "2026-11-28",
+  "categories": [
+    {
+      "id": "topic-research",
+      "name": "选题与热点",
+      "icon": "🔥",
+      "desc": "热点追踪、爆款拆解与选题策划"
+    },
+    {
+      "id": "content-writing",
+      "name": "文案与写作",
+      "icon": "✍️",
+      "desc": "多平台文案、口播脚本与去 AI 味"
+    },
+    {
+      "id": "visual-cover",
+      "name": "视觉与配图",
+      "icon": "🎨",
+      "desc": "封面设计、信息图、漫画与幻灯片"
+    },
+    {
+      "id": "distribution-adapt",
+      "name": "多平台分发",
+      "icon": "🚀",
+      "desc": "一鱼多吃、公众号/小红书/X 发布与 SEO"
+    },
+    {
+      "id": "analytics-review",
+      "name": "数据复盘",
+      "icon": "📊",
+      "desc": "漏斗诊断、流量归因与爆款迭代"
+    },
+    {
+      "id": "video-shorts",
+      "name": "AI 视频口播",
+      "icon": "🎬",
+      "desc": "程序化视频、本地剪辑与口播字幕"
+    },
+    {
+      "id": "personal-learning",
+      "name": "个人学习与笔记",
+      "icon": "🧠",
+      "desc": "费曼/苏格拉底追问、思维模型与 Obsidian"
+    },
+    {
+      "id": "coding-dev",
+      "name": "写代码与工程",
+      "icon": "💻",
+      "desc": "TDD、架构审查、规范化编程工作流"
+    },
+    {
+      "id": "design-ui",
+      "name": "UI 与审美设计",
+      "icon": "✨",
+      "desc": "界面设计、视觉质感与反模板化审查"
+    },
+    {
+      "id": "hubs-meta",
+      "name": "导航与元技能",
+      "icon": "🧭",
+      "desc": "大型 Skill 导航库与自动沉淀元技能"
+    }
+  ],
+  "items": [
+    {
+      "id": "local-analytics-review",
+      "name": "analytics-review",
+      "repo": "KeepHot/ai-media-skills/analytics-review",
+      "category": "analytics-review",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 自媒体数据复盘与爆款迭代。用于分析已发布内容的曝光、点击率、完播率、互动率与转化数据，诊断瓶颈并输出下一期选题与优化动作。",
+      "tags": [
+        "内置核心",
+        "自媒体工作流"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/analytics-review/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/analytics-review\" ~/.agents/skills/analytics-review"
+    },
+    {
+      "id": "local-baoyu-article-illustrator",
+      "name": "baoyu-article-illustrator",
+      "repo": "KeepHot/ai-media-skills/baoyu-article-illustrator",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. Use when user asks to \"illustrate article\", \"add images\", \"generate images for article\", or \"为文章配图\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-article-illustrator\" ~/.agents/skills/baoyu-article-illustrator"
+    },
+    {
+      "id": "local-baoyu-comic",
+      "name": "baoyu-comic",
+      "repo": "KeepHot/ai-media-skills/baoyu-comic",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Knowledge comic creator supporting multiple art styles and tones. Creates original educational comics with detailed panel layouts and batch-capable image generation. Use when user asks to create \"知识漫画\", \"教育漫画\", \"biography comic\", \"tutorial comic\", or \"Logicomix-style comic\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-comic/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-comic\" ~/.agents/skills/baoyu-comic"
+    },
+    {
+      "id": "local-baoyu-compress-image",
+      "name": "baoyu-compress-image",
+      "repo": "KeepHot/ai-media-skills/baoyu-compress-image",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to \"compress image\", \"optimize image\", \"convert to webp\", or reduce image file size.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-compress-image/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-compress-image\" ~/.agents/skills/baoyu-compress-image"
+    },
+    {
+      "id": "local-baoyu-cover-image",
+      "name": "baoyu-cover-image",
+      "repo": "KeepHot/ai-media-skills/baoyu-cover-image",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to \"generate cover image\", \"create article cover\", or \"make cover\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-cover-image\" ~/.agents/skills/baoyu-cover-image"
+    },
+    {
+      "id": "local-baoyu-danger-gemini-web",
+      "name": "baoyu-danger-gemini-web",
+      "repo": "KeepHot/ai-media-skills/baoyu-danger-gemini-web",
+      "category": "hubs-meta",
+      "source": "builtin",
+      "stars": null,
+      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when other skills need image generation backend, or when user requests \"generate image with Gemini\", \"Gemini text generation\", or needs vision-capable AI generation.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-danger-gemini-web/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-danger-gemini-web\" ~/.agents/skills/baoyu-danger-gemini-web"
+    },
+    {
+      "id": "local-baoyu-danger-x-to-markdown",
+      "name": "baoyu-danger-x-to-markdown",
+      "repo": "KeepHot/ai-media-skills/baoyu-danger-x-to-markdown",
+      "category": "topic-research",
+      "source": "builtin",
+      "stars": null,
+      "description": "Converts X (Twitter) tweets and articles to markdown with YAML front matter. Uses reverse-engineered API requiring user consent. Use when user mentions \"X to markdown\", \"tweet to markdown\", \"save tweet\", or provides x.com/twitter.com URLs for conversion.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-danger-x-to-markdown/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-danger-x-to-markdown\" ~/.agents/skills/baoyu-danger-x-to-markdown"
+    },
+    {
+      "id": "local-baoyu-diagram",
+      "name": "baoyu-diagram",
+      "repo": "KeepHot/ai-media-skills/baoyu-diagram",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or conceptual diagram, visualization of a system, process flow, data flow, component relationship, network topology, decision tree, org chart, state machine, or any visual representation of structure/logic/process. Also trigger when the user says \"画个图\" \"画一个架构图\" \"diagram\" \"flowchart\" \"sequence diagram\" \"draw me a ...\" or uploads content and asks to visualize it. Outputs a dark-theme SVG, a light-theme SVG, and a @2x PNG of each.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-diagram/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-diagram\" ~/.agents/skills/baoyu-diagram"
+    },
+    {
+      "id": "local-baoyu-electron-extract",
+      "name": "baoyu-electron-extract",
+      "repo": "KeepHot/ai-media-skills/baoyu-electron-extract",
+      "category": "hubs-meta",
+      "source": "builtin",
+      "stars": null,
+      "description": "Extracts resources and JavaScript from any installed Electron app (`.asar` bundle), restoring original sources from `.js.map` files when available or formatting minified code with Prettier otherwise. Use when user wants to \"extract Electron app\", \"decompile Electron\", \"get the source code of <app>\", \"inspect app.asar\", \"看 Electron 应用源码\", \"提取 .asar\", or asks how a desktop Electron app is built. Skips `node_modules` and supports both macOS and Windows.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-electron-extract/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-electron-extract\" ~/.agents/skills/baoyu-electron-extract"
+    },
+    {
+      "id": "local-baoyu-format-markdown",
+      "name": "baoyu-format-markdown",
+      "repo": "KeepHot/ai-media-skills/baoyu-format-markdown",
+      "category": "content-writing",
+      "source": "builtin",
+      "stars": null,
+      "description": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename}-formatted.md.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-format-markdown/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-format-markdown\" ~/.agents/skills/baoyu-format-markdown"
+    },
+    {
+      "id": "local-baoyu-image-gen",
+      "name": "baoyu-image-gen",
+      "repo": "KeepHot/ai-media-skills/baoyu-image-gen",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch parallel generation when the user already has multiple prompts or wants stable multi-image throughput. Use when user asks to generate, create, or draw images.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-image-gen/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-image-gen\" ~/.agents/skills/baoyu-image-gen"
+    },
+    {
+      "id": "local-baoyu-infographic",
+      "name": "baoyu-infographic",
+      "repo": "KeepHot/ai-media-skills/baoyu-infographic",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Generate professional infographics with 21 layout types and 22 visual styles. Analyzes content, recommends layout×style combinations, and generates publication-ready infographics. Use when user asks to create \"infographic\", \"信息图\", \"visual summary\", \"可视化\", or \"高密度信息大图\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-infographic/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-infographic\" ~/.agents/skills/baoyu-infographic"
+    },
+    {
+      "id": "local-baoyu-markdown-to-html",
+      "name": "baoyu-markdown-to-html",
+      "repo": "KeepHot/ai-media-skills/baoyu-markdown-to-html",
+      "category": "distribution-adapt",
+      "source": "builtin",
+      "stars": null,
+      "description": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Use when user asks for \"markdown to html\", \"convert md to html\", \"md 转 html\", \"微信外链转底部引用\", or needs styled HTML output from markdown.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-markdown-to-html/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-markdown-to-html\" ~/.agents/skills/baoyu-markdown-to-html"
+    },
+    {
+      "id": "local-baoyu-podcast-summary",
+      "name": "baoyu-podcast-summary",
+      "repo": "KeepHot/ai-media-skills/baoyu-podcast-summary",
+      "category": "personal-learning",
+      "source": "builtin",
+      "stars": null,
+      "description": "Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user's preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts a pasted transcript, a transcript file, or a YouTube URL (transcript fetched through baoyu-youtube-transcript), infers unnamed speakers from context, and uses web search to verify names and supply background. Use when the user provides a transcript or a podcast/interview link and asks to \"summarize this podcast\", \"podcast summary\", \"interview summary\", \"key takeaways\", \"总结播客\", \"播客总结\", \"访谈总结\", \"总结一下这期播客\", \"总结这个访谈\", or shares a YouTube interview and wants a written summary rather than the raw transcript.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-podcast-summary\" ~/.agents/skills/baoyu-podcast-summary"
+    },
+    {
+      "id": "local-baoyu-post-to-wechat",
+      "name": "baoyu-post-to-wechat",
+      "repo": "KeepHot/ai-media-skills/baoyu-post-to-wechat",
+      "category": "distribution-adapt",
+      "source": "builtin",
+      "stars": null,
+      "description": "Posts content to WeChat Official Account (微信公众号) via API or Chrome CDP. Supports article posting (文章) with HTML, markdown, or plain text input, and image-text posting (贴图, formerly 图文) with multiple images. Markdown article workflows default to converting ordinary external links into bottom citations for WeChat-friendly output. Use when user mentions \"发布公众号\", \"post to wechat\", \"微信公众号\", or \"贴图/图文/文章\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-post-to-wechat/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-post-to-wechat\" ~/.agents/skills/baoyu-post-to-wechat"
+    },
+    {
+      "id": "local-baoyu-post-to-weibo",
+      "name": "baoyu-post-to-weibo",
+      "repo": "KeepHot/ai-media-skills/baoyu-post-to-weibo",
+      "category": "distribution-adapt",
+      "source": "builtin",
+      "stars": null,
+      "description": "Posts content to Weibo (微博). Supports regular posts with text, images, and videos, and headline articles (头条文章) with Markdown input via Chrome CDP. Use when user asks to \"post to Weibo\", \"发微博\", \"发布微博\", \"publish to Weibo\", \"share on Weibo\", \"写微博\", or \"微博头条文章\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-post-to-weibo/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-post-to-weibo\" ~/.agents/skills/baoyu-post-to-weibo"
+    },
+    {
+      "id": "local-baoyu-post-to-x",
+      "name": "baoyu-post-to-x",
+      "repo": "KeepHot/ai-media-skills/baoyu-post-to-x",
+      "category": "distribution-adapt",
+      "source": "builtin",
+      "stars": null,
+      "description": "Posts content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). In Codex, honor explicit requests for the Codex Chrome plugin/@chrome by using the Chrome Extension workflow; otherwise use Chrome Computer Use when available and fall back to real Chrome CDP scripts only when allowed. Use when user asks to \"post to X\", \"tweet\", \"publish to Twitter\", or \"share on X\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-post-to-x/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-post-to-x\" ~/.agents/skills/baoyu-post-to-x"
+    },
+    {
+      "id": "local-baoyu-slide-deck",
+      "name": "baoyu-slide-deck",
+      "repo": "KeepHot/ai-media-skills/baoyu-slide-deck",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\".",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-slide-deck/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-slide-deck\" ~/.agents/skills/baoyu-slide-deck"
+    },
+    {
+      "id": "local-baoyu-translate",
+      "name": "baoyu-translate",
+      "repo": "KeepHot/ai-media-skills/baoyu-translate",
+      "category": "content-writing",
+      "source": "builtin",
+      "stars": null,
+      "description": ">-",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-translate/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-translate\" ~/.agents/skills/baoyu-translate"
+    },
+    {
+      "id": "local-baoyu-url-to-markdown",
+      "name": "baoyu-url-to-markdown",
+      "repo": "KeepHot/ai-media-skills/baoyu-url-to-markdown",
+      "category": "personal-learning",
+      "source": "builtin",
+      "stars": null,
+      "description": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via interaction wait modes. Use when user wants to save a webpage as markdown.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-url-to-markdown/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-url-to-markdown\" ~/.agents/skills/baoyu-url-to-markdown"
+    },
+    {
+      "id": "local-baoyu-wechat-summary",
+      "name": "baoyu-wechat-summary",
+      "repo": "KeepHot/ai-media-skills/baoyu-wechat-summary",
+      "category": "personal-learning",
+      "source": "builtin",
+      "stars": null,
+      "description": "Summarizes WeChat group chat highlights into a structured digest using the local wx-cli binary (https://github.com/jackwener/wx-cli). Generates a normal digest by default; a roast (毒舌) version is opt-in. Maintains per-group history (history.json + history-digests.jsonl), per-user profiles, and per-group fact memory (memory.md) across runs, with privacy guardrails baked in. Use when the user asks to \"总结群聊\", \"群聊精华\", \"群聊摘要\", \"summarize group chat\", \"group chat digest\", mentions a WeChat group name with a time range, says \"帮我看看 XX 群最近聊了什么\", \"XX 群有什么值得看的\", or asks to \"回溯画像\" / \"初始化画像\" / \"backfill profiles\". Adds the roast version when the user says \"毒舌版\", \"roast 版\", \"再来个毒舌的\", or similar.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-wechat-summary/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-wechat-summary\" ~/.agents/skills/baoyu-wechat-summary"
+    },
+    {
+      "id": "local-baoyu-xhs-images",
+      "name": "baoyu-xhs-images",
+      "repo": "KeepHot/ai-media-skills/baoyu-xhs-images",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "Generates infographic image card series with 12 visual styles, 8 layouts, and 3 color palettes. Breaks content into 1-10 cartoon-style image cards optimized for social media engagement. Use when user mentions \"小红书图片\", \"小红书种草\", \"小绿书\", \"微信图文\", \"微信贴图\", \"image cards\", \"图片卡片\", baoyu-xhs-images, or wants social media infographic series.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-xhs-images\" ~/.agents/skills/baoyu-xhs-images"
+    },
+    {
+      "id": "local-baoyu-youtube-transcript",
+      "name": "baoyu-youtube-transcript",
+      "repo": "KeepHot/ai-media-skills/baoyu-youtube-transcript",
+      "category": "topic-research",
+      "source": "builtin",
+      "stars": null,
+      "description": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube transcript\", \"download subtitles\", \"get captions\", \"YouTube字幕\", \"YouTube封面\", \"视频封面\", \"video thumbnail\", \"video cover image\", or provides a YouTube URL and wants the transcript/subtitle text or cover image extracted.",
+      "tags": [
+        "内置扩展",
+        "baoyu-skills"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/baoyu-youtube-transcript/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/baoyu-youtube-transcript\" ~/.agents/skills/baoyu-youtube-transcript"
+    },
+    {
+      "id": "local-content-writing",
+      "name": "content-writing",
+      "repo": "KeepHot/ai-media-skills/content-writing",
+      "category": "content-writing",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 自媒体多平台文案与脚本创作。用于根据选题卡生成去 AI 味、强钩子、符合目标平台语境的公众号长文、小红书图文、短视频口播脚本或 X 串文。",
+      "tags": [
+        "内置核心",
+        "自媒体工作流"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/content-writing/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/content-writing\" ~/.agents/skills/content-writing"
+    },
+    {
+      "id": "local-distribution-adapt",
+      "name": "distribution-adapt",
+      "repo": "KeepHot/ai-media-skills/distribution-adapt",
+      "category": "distribution-adapt",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 自媒体「一鱼多吃」与多平台分发适配。将一篇核心母稿快速改写为适配公众号、小红书、即刻、X、短视频等多个平台的发布包（含标题、正文、标签与评论区置顶）。",
+      "tags": [
+        "内置核心",
+        "自媒体工作流"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/distribution-adapt/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/distribution-adapt\" ~/.agents/skills/distribution-adapt"
+    },
+    {
+      "id": "local-topic-research",
+      "name": "topic-research",
+      "repo": "KeepHot/ai-media-skills/topic-research",
+      "category": "topic-research",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 自媒体热点追踪与选题策划。用于围绕指定赛道、受众和平台，挖掘高潜力选题、拆解爆款角度、评估传播潜力并输出结构化选题卡。",
+      "tags": [
+        "内置核心",
+        "自媒体工作流"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/topic-research/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/topic-research\" ~/.agents/skills/topic-research"
+    },
+    {
+      "id": "local-visual-cover",
+      "name": "visual-cover",
+      "repo": "KeepHot/ai-media-skills/visual-cover",
+      "category": "visual-cover",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 自媒体封面与配图提示词设计。用于根据文章或视频主题，设计高点击率封面构图方案、大字文案排版建议以及可直接用于 AI 绘图的英文/中文 Prompt。",
+      "tags": [
+        "内置核心",
+        "自媒体工作流"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/visual-cover/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/visual-cover\" ~/.agents/skills/visual-cover"
+    },
+    {
+      "id": "ext-topic-research-instagram-agent-skill",
+      "name": "instagram-agent-skill",
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "category": "topic-research",
+      "source": "external",
+      "stars": 9530,
+      "description": "包含 13 个社媒运营 Skill，内置 26 套评分钩子公式、爆款选题研究（viral research）、文案质检与去 AI 味",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "install": "npx skills add https://github.com/Jakeschincariol/instagram-agent-skill"
+    },
+    {
+      "id": "ext-topic-research-last30days-skill",
+      "name": "last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "category": "topic-research",
+      "source": "external",
+      "stars": 76417,
+      "description": "跨多个网络平台调研最近 30 天热点话题并整理一手来源的智能体技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "install": "npx skills add https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "id": "ext-topic-research-hot-info-crawler",
+      "name": "hot-info-crawler",
+      "repo": "Wjiajie/hot-info-crawler",
+      "category": "topic-research",
+      "source": "external",
+      "stars": null,
+      "description": "多平台热点自动抓取（X / HuggingFace / YouTube / Reddit / 即刻），中文总结并增量写入 Obsidian",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Wjiajie/hot-info-crawler",
+      "install": "npx skills add https://github.com/Wjiajie/hot-info-crawler"
+    },
+    {
+      "id": "ext-topic-research-claude-skills-collection",
+      "name": "claude-skills-collection",
+      "repo": "ma2ong/claude-skills-collection",
+      "category": "topic-research",
+      "source": "external",
+      "stars": null,
+      "description": "中文自媒体全流程 Skill 集合，含热点采集、自动选题、一手证据研究与活人感写作",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/ma2ong/claude-skills-collection",
+      "install": "npx skills add https://github.com/ma2ong/claude-skills-collection"
+    },
+    {
+      "id": "ext-topic-research-social-media-research-skills",
+      "name": "social-media-research-skills",
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "category": "topic-research",
+      "source": "external",
+      "stars": 8064,
+      "description": "跨 TikTok / Instagram / YouTube / Reddit / X / LinkedIn 的爆款异常帖挖掘、评论区痛点采集、竞品拆解与趋势追踪",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "install": "npx skills add https://github.com/ScrapeCreators/social-media-research-skills"
+    },
+    {
+      "id": "ext-topic-research-ai-marketing-claude",
+      "name": "ai-marketing-claude",
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "category": "topic-research",
+      "source": "external",
+      "stars": 2952,
+      "description": "15 个营销 Skill，支持并行 subagent 做竞品情报与内容日历（content calendars）规划",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "install": "npx skills add https://github.com/zubair-trabzada/ai-marketing-claude"
+    },
+    {
+      "id": "ext-content-writing-humanizer",
+      "name": "humanizer",
+      "repo": "blader/humanizer",
+      "category": "content-writing",
+      "source": "external",
+      "stars": 74374,
+      "description": "专门识别和改写常见 AI 写作痕迹的文本编辑技能，强力去 AI 味",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/blader/humanizer",
+      "install": "npx skills add https://github.com/blader/humanizer"
+    },
+    {
+      "id": "ext-content-writing-marketingskills",
+      "name": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "category": "content-writing",
+      "source": "external",
+      "stars": 62800,
+      "description": "高星营销 Skill 合集，涵盖高转化 Copywriting、CRO、SEO/GEO、增长工程等写作框架",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "install": "npx skills add https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "id": "ext-content-writing-baoyu-skills",
+      "name": "baoyu-skills",
+      "repo": "JimLiu/baoyu-skills",
+      "category": "content-writing",
+      "source": "external",
+      "stars": 27898,
+      "description": "中文自媒体 Skill 全家桶，覆盖内容写作、信息图/配图、小红书、公众号、X 发文等全链路",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "install": "npx skills add https://github.com/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "ext-content-writing-sepia",
+      "name": "sepia",
+      "repo": "Nanako0129/sepia",
+      "category": "content-writing",
+      "source": "external",
+      "stars": 3960,
+      "description": "专门的 De-AI（去 AI 味）写作 Skill，适配 Claude Code / Codex / Antigravity",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Nanako0129/sepia",
+      "install": "npx skills add https://github.com/Nanako0129/sepia"
+    },
+    {
+      "id": "ext-content-writing-aaron-marketing-skills",
+      "name": "aaron-marketing-skills",
+      "repo": "aaron-he-zhu/aaron-marketing-skills",
+      "category": "content-writing",
+      "source": "external",
+      "stars": 3203,
+      "description": "120 个营销 Skill，涵盖叙事（Narrative）、社媒、SEO/GEO，自带 8 道质量审核门禁",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "install": "npx skills add https://github.com/aaron-he-zhu/aaron-marketing-skills"
+    },
+    {
+      "id": "ext-visual-cover-baoyu-skills",
+      "name": "baoyu-skills",
+      "repo": "JimLiu/baoyu-skills",
+      "category": "visual-cover",
+      "source": "external",
+      "stars": 27898,
+      "description": "内置多套中文自媒体视觉 Skill（封面图、信息图、漫画分镜、小红书卡片等）",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "install": "npx skills add https://github.com/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "ext-visual-cover-banana-claude",
+      "name": "banana-claude",
+      "repo": "AgriciDaniel/banana-claude",
+      "category": "visual-cover",
+      "source": "external",
+      "stars": 1264,
+      "description": "面向 AI Agent 的创意总监级生图 Skill（基于 Gemini），适合生成风格统一的视觉素材",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/AgriciDaniel/banana-claude",
+      "install": "npx skills add https://github.com/AgriciDaniel/banana-claude"
+    },
+    {
+      "id": "ext-visual-cover-tait-crt-interface-skill",
+      "name": "tait-crt-interface-skill",
+      "repo": "TaiT-tt/tait-crt-interface-skill",
+      "category": "visual-cover",
+      "source": "external",
+      "stars": 562,
+      "description": "特色视觉风格生图 Skill，适合学习如何把固定画风/美学标准固化为 `SKILL.md`",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/TaiT-tt/tait-crt-interface-skill",
+      "install": "npx skills add https://github.com/TaiT-tt/tait-crt-interface-skill"
+    },
+    {
+      "id": "ext-visual-cover-imagegen-skills",
+      "name": "imagegen-skills",
+      "repo": "Leonxlnx/imagegen-skills",
+      "category": "visual-cover",
+      "source": "external",
+      "stars": 106,
+      "description": "品牌视觉套件（brand kits）与视觉设计生图 Skill",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Leonxlnx/imagegen-skills",
+      "install": "npx skills add https://github.com/Leonxlnx/imagegen-skills"
+    },
+    {
+      "id": "ext-distribution-adapt-claude-seo",
+      "name": "claude-seo",
+      "repo": "AgriciDaniel/claude-seo",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 32903,
+      "description": "26 个子技能 + 19 个子智能体，覆盖技术 SEO、GEO/AEO（AI 搜索优化）、Schema 与外链分析",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "install": "npx skills add https://github.com/AgriciDaniel/claude-seo"
+    },
+    {
+      "id": "ext-distribution-adapt-geo-seo-claude",
+      "name": "geo-seo-claude",
+      "repo": "zubair-trabzada/geo-seo-claude",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 11872,
+      "description": "SEO + GEO（AI 搜索优化）Skill，适合长文/海外内容分发前的搜索流量适配",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "install": "npx skills add https://github.com/zubair-trabzada/geo-seo-claude"
+    },
+    {
+      "id": "ext-distribution-adapt-md2wechat-skill",
+      "name": "md2wechat-skill",
+      "repo": "geekjourneyx/md2wechat-skill",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 3829,
+      "description": "面向 AI Agent 的公众号创作与发布 CLI：Markdown 排版、AI 配图、预览、推送草稿箱，支持保存知乎/CSDN/头条草稿",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/geekjourneyx/md2wechat-skill",
+      "install": "npx skills add https://github.com/geekjourneyx/md2wechat-skill"
+    },
+    {
+      "id": "ext-distribution-adapt-XiaohongshuSkills",
+      "name": "XiaohongshuSkills",
+      "repo": "white0dew/XiaohongshuSkills",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 3636,
+      "description": "支持小红书自动发布、自动评论、自动检索的高星 Skill，适配 OpenClaw / Codex / CC",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/white0dew/XiaohongshuSkills",
+      "install": "npx skills add https://github.com/white0dew/XiaohongshuSkills"
+    },
+    {
+      "id": "ext-distribution-adapt-xiaohongshu-skills",
+      "name": "xiaohongshu-skills",
+      "repo": "autoclaw-cc/xiaohongshu-skills",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 2065,
+      "description": "小红书自动化运营与发布 Skill 集合",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/autoclaw-cc/xiaohongshu-skills",
+      "install": "npx skills add https://github.com/autoclaw-cc/xiaohongshu-skills"
+    },
+    {
+      "id": "ext-distribution-adapt-xiaohongshu-skills",
+      "name": "xiaohongshu-skills",
+      "repo": "vivy-yi/xiaohongshu-skills",
+      "category": "distribution-adapt",
+      "source": "external",
+      "stars": 572,
+      "description": "139 个小红书运营 Skill，覆盖内容创作、互动、平台规则与转化 9 大分类",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/vivy-yi/xiaohongshu-skills",
+      "install": "npx skills add https://github.com/vivy-yi/xiaohongshu-skills"
+    },
+    {
+      "id": "ext-analytics-review-marketingskills",
+      "name": "marketingskills",
+      "repo": "coreyhaines31/marketingskills",
+      "category": "analytics-review",
+      "source": "external",
+      "stars": 62800,
+      "description": "内置 `analytics-tracking`、转化归因与增长实验复盘模块",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "install": "npx skills add https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "id": "ext-analytics-review-marketing-skills",
+      "name": "marketing-skills",
+      "repo": "irinabuht12-oss/marketing-skills",
+      "category": "analytics-review",
+      "source": "external",
+      "stars": 8457,
+      "description": "49 个营销与投放分析 Skill（含广告数据、SEO 与 AI 可见度追踪）",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/irinabuht12-oss/marketing-skills",
+      "install": "npx skills add https://github.com/irinabuht12-oss/marketing-skills"
+    },
+    {
+      "id": "ext-analytics-review-seo-skills",
+      "name": "seo-skills",
+      "repo": "Illyism/seo-skills",
+      "category": "analytics-review",
+      "source": "external",
+      "stars": 2164,
+      "description": "30 个开源 SEO/SERP 诊断与流量复盘 Skill",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Illyism/seo-skills",
+      "install": "npx skills add https://github.com/Illyism/seo-skills"
+    },
+    {
+      "id": "ext-analytics-review-high-stakes-analytics-decision-lab",
+      "name": "high-stakes-analytics-decision-lab",
+      "repo": "limingrui679-design/high-stakes-analytics-decision-lab",
+      "category": "analytics-review",
+      "source": "external",
+      "stars": 1006,
+      "description": "严谨的数据分析决策 Skill，强制将每个结论与原始数据和计算过程绑定",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/limingrui679-design/high-stakes-analytics-decision-lab",
+      "install": "npx skills add https://github.com/limingrui679-design/high-stakes-analytics-decision-lab"
+    },
+    {
+      "id": "ext-analytics-review-data-analytics-skills",
+      "name": "data-analytics-skills",
+      "repo": "nimrodfisher/data-analytics-skills",
+      "category": "analytics-review",
+      "source": "external",
+      "stars": 558,
+      "description": "通用数据分析 Skill 集合，适合做账号周报/月报与漏斗指标拆解",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/nimrodfisher/data-analytics-skills",
+      "install": "npx skills add https://github.com/nimrodfisher/data-analytics-skills"
+    },
+    {
+      "id": "ext-video-shorts-hyperframes",
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 91585,
+      "description": "HeyGen 开源 AI 视频编辑器，通过编写 HTML 渲染 MP4，支持配合 Claude Code / Codex 剪辑与二创",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "ext-video-shorts-OpenMontage",
+      "name": "OpenMontage",
+      "repo": "OpenMontageInc/OpenMontage",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 83877,
+      "description": "开源 Agentic 视频制作系统，含 12 条制作流水线、100+ 工具与 700+ Agent Skill 文件",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "install": "npx skills add https://github.com/OpenMontageInc/OpenMontage"
+    },
+    {
+      "id": "ext-video-shorts-ffmpeg-skill",
+      "name": "ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 11948,
+      "description": "本地 FFmpeg 剪辑 Skill（42 个工具）：剪辑、字幕、重构画幅、响度标准化、多平台导出，无需云端和 API Key",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "install": "npx skills add https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+      "id": "ext-video-shorts-skills",
+      "name": "skills",
+      "repo": "remotion-dev/skills",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": null,
+      "description": "Remotion 官方 Agent Skills，用自然语言驱动 React 程序化视频、动效字幕卡点与 MP4 渲染",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add https://github.com/remotion-dev/skills"
+    },
+    {
+      "id": "ext-personal-learning-i-have-adhd",
+      "name": "i-have-adhd",
+      "repo": "ayghri/i-have-adhd",
+      "category": "personal-learning",
+      "source": "external",
+      "stars": 62792,
+      "description": "引导 AI 结论先行、精简排版、降低阅读负担的输出技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "install": "npx skills add https://github.com/ayghri/i-have-adhd"
+    },
+    {
+      "id": "ext-personal-learning-obsidian-skills",
+      "name": "obsidian-skills",
+      "repo": "obsidianmd/obsidian-skills",
+      "category": "personal-learning",
+      "source": "external",
+      "stars": 54369,
+      "description": "Obsidian 官方 Skill，支持直接读写双链 Markdown、Bases 动态表格与 JSON Canvas",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "install": "npx skills add https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
+      "id": "ext-personal-learning-nuwa-skill",
+      "name": "nuwa-skill",
+      "repo": "alchaincyf/nuwa-skill",
+      "category": "personal-learning",
+      "source": "external",
+      "stars": 39213,
+      "description": "将任意人物的思维模型与表达特征蒸馏为可复用 Skill（可定制大师/导师追问模式）",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/alchaincyf/nuwa-skill",
+      "install": "npx skills add https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "id": "ext-personal-learning-book-to-skill",
+      "name": "book-to-skill",
+      "repo": "virgiliojr94/book-to-skill",
+      "category": "personal-learning",
+      "source": "external",
+      "stars": 39173,
+      "description": "把技术书籍 PDF 转换为可学习、可随时查阅的 Claude Code 技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "install": "npx skills add https://github.com/virgiliojr94/book-to-skill"
+    },
+    {
+      "id": "ext-personal-learning-feynman-skill",
+      "name": "feynman-skill",
+      "repo": "alchaincyf/feynman-skill",
+      "category": "personal-learning",
+      "source": "external",
+      "stars": null,
+      "description": "费曼学习法与苏格拉底式追问 Skill，通过连续反问检验真实理解深度",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/alchaincyf/feynman-skill",
+      "install": "npx skills add https://github.com/alchaincyf/feynman-skill"
+    },
+    {
+      "id": "ext-coding-dev-skills",
+      "name": "skills",
+      "repo": "mattpocock/skills",
+      "category": "coding-dev",
+      "source": "external",
+      "stars": 334324,
+      "description": "工程实践相关的智能体技能集合，含架构拷打与文档同步等工作流",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "install": "npx skills add https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "ext-coding-dev-superpowers",
+      "name": "superpowers",
+      "repo": "obra/superpowers",
+      "category": "coding-dev",
+      "source": "external",
+      "stars": 328387,
+      "description": "最热门的编程智能体技能框架，强制执行头脑风暴 → 拆解计划 → TDD → 代码审查 → 验证完成",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/obra/superpowers",
+      "install": "npx skills add https://github.com/obra/superpowers"
+    },
+    {
+      "id": "ext-coding-dev-ECC",
+      "name": "ECC",
+      "repo": "affaan-m/ECC",
+      "category": "coding-dev",
+      "source": "external",
+      "stars": 311924,
+      "description": "面向编程智能体的性能优化体系，覆盖技能、记忆、安全和研究流程",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/affaan-m/ECC",
+      "install": "npx skills add https://github.com/affaan-m/ECC"
+    },
+    {
+      "id": "ext-coding-dev-andrej-karpathy-skills",
+      "name": "andrej-karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "category": "coding-dev",
+      "source": "external",
+      "stars": 236237,
+      "description": "将 Karpathy 关于大模型编程常见问题的建议整理为 Claude Code 行为指导文件",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "install": "npx skills add https://github.com/multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "id": "ext-coding-dev-skills",
+      "name": "skills",
+      "repo": "anthropics/skills",
+      "category": "coding-dev",
+      "source": "external",
+      "stars": 201565,
+      "description": "Anthropic 官方 Agent Skills 参考仓库，含 `docx` / `pdf` / `pptx` / `xlsx` 等基础技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills"
+    },
+    {
+      "id": "ext-design-ui-ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "design-ui",
+      "source": "external",
+      "stars": 155195,
+      "description": "为 AI 编程助手补充界面设计与用户体验知识的专业技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "id": "ext-design-ui-taste-skill",
+      "name": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "category": "design-ui",
+      "source": "external",
+      "stars": 122374,
+      "description": "通过艺术指导、参考图和浏览器检查提升 AI 界面设计效果的技能",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "install": "npx skills add https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "id": "ext-design-ui-impeccable",
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "category": "design-ui",
+      "source": "external",
+      "stars": 118114,
+      "description": "为编程智能体提供设计表达、界面润色和审查能力，避免生成“AI 廉价感”界面",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/pbakaus/impeccable",
+      "install": "npx skills add https://github.com/pbakaus/impeccable"
+    },
+    {
+      "id": "ext-hubs-meta-awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "category": "hubs-meta",
+      "source": "external",
+      "stars": 80472,
+      "description": "为 Claude 工作流精选的技能、工具与外部应用集成目录",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "install": "npx skills add https://github.com/ComposioHQ/awesome-claude-skills"
+    },
+    {
+      "id": "ext-hubs-meta-agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "category": "hubs-meta",
+      "source": "external",
+      "stars": 50455,
+      "description": "适用于多种编程助手的可复用智能体技能目录",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "install": "npx skills add https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "id": "ext-hubs-meta-awesome-agent-skills",
+      "name": "awesome-agent-skills",
+      "repo": "VoltAgent/awesome-agent-skills",
+      "category": "hubs-meta",
+      "source": "external",
+      "stars": 37598,
+      "description": "兼容多种助手的社区精选 Agent Skills 大合集",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "install": "npx skills add https://github.com/VoltAgent/awesome-agent-skills"
+    },
+    {
+      "id": "ext-hubs-meta-one-skill-to-rule-them-all",
+      "name": "one-skill-to-rule-them-all",
+      "repo": "rebelytics/one-skill-to-rule-them-all",
+      "category": "hubs-meta",
+      "source": "external",
+      "stars": null,
+      "description": "元技能（Meta-Skill）：观察对话中的反复纠正，自动沉淀为新的 `SKILL.md`",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "install": "npx skills add https://github.com/rebelytics/one-skill-to-rule-them-all"
+    }
+  ]
+}

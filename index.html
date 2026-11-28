@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI Skill Portal · 个人 Agent Skills 分类门户</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">✦</span>
+        <div>
+          <div class="brand-title">AI Skill Portal</div>
+          <div class="brand-sub">PERSONAL SKILL HUB</div>
+        </div>
+      </div>
+
+      <p class="nav-label">按用途分类</p>
+      <nav class="cat-nav" id="category-nav" aria-label="Skill 分类"></nav>
+
+      <div class="sidebar-footer">
+        <strong>一处收纳，随时调用。</strong>
+        <p>内置 27 个本地 Skill 与全网精选高星仓库，一键复制安装命令。</p>
+        <a class="repo-link" href="https://github.com/KeepHot/ai-media-skills" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumb">Skill 门户 / <b id="current-cat-name">全部分类</b></div>
+        <div class="topbar-meta" id="updated-at"></div>
+      </header>
+
+      <section class="hero">
+        <h1>个人 AI Agent Skills 门户</h1>
+        <p id="current-cat-desc">按场景分类收纳自媒体创作、视频口播、个人学习追问、写代码与设计等高价值 Skill。</p>
+      </section>
+
+      <section class="metrics" aria-label="统计概览">
+        <div class="metric">
+          <label>当前展示</label>
+          <strong id="stat-shown">—</strong>
+        </div>
+        <div class="metric">
+          <label>本地已内置</label>
+          <strong id="stat-builtin">—</strong>
+        </div>
+        <div class="metric">
+          <label>外部 GitHub 精选</label>
+          <strong id="stat-external">—</strong>
+        </div>
+        <div class="metric">
+          <label>分类总数</label>
+          <strong id="stat-categories">—</strong>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <div class="search-box">
+          <input id="search-input" type="search" placeholder="搜索 Skill 名称、仓库、简介或标签…" autocomplete="off">
+          <button id="clear-search" type="button" aria-label="清空搜索" hidden>×</button>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="来源筛选">
+          <button class="filter-btn active" data-source="all" type="button">全部</button>
+          <button class="filter-btn" data-source="builtin" type="button">本地内置</button>
+          <button class="filter-btn" data-source="external" type="button">GitHub 精选</button>
+        </div>
+
+        <select id="sort-select" class="sort-select" aria-label="排序方式">
+          <option value="default">默认排序（内置优先）</option>
+          <option value="stars">按 GitHub Stars 降序</option>
+          <option value="name">按名称 A-Z</option>
+        </select>
+      </section>
+
+      <section class="grid" id="skill-grid" aria-live="polite"></section>
+      <div class="empty" id="empty-state" hidden>没有找到匹配的 Skill，试试更换关键词或切换分类。</div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
