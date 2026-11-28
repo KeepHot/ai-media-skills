@@ -62,6 +62,30 @@
       "name": "导航与元技能",
       "icon": "🧭",
       "desc": "大型 Skill 导航库与自动沉淀元技能"
+    },
+    {
+      "id": "browser-scraping",
+      "name": "浏览器与抓取",
+      "icon": "🌐",
+      "desc": "浏览器自动化、网页抓取、填表测试与文档转 Markdown"
+    },
+    {
+      "id": "deep-research",
+      "name": "深度调研与研报",
+      "icon": "🔬",
+      "desc": "行业/竞品深度研究、论文精读、多信源核验与知识图谱"
+    },
+    {
+      "id": "product-indie",
+      "name": "产品与独立开发",
+      "icon": "🧩",
+      "desc": "PRD 需求拆解、用户画像、落地页转化与商业化增长"
+    },
+    {
+      "id": "security-ops",
+      "name": "安全审计与运维",
+      "icon": "🛡️",
+      "desc": "代码安全审计、漏洞挖掘、渗透测试与系统排障"
     }
   ],
   "items": [
@@ -1127,6 +1151,201 @@
       ],
       "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
       "install": "npx skills add https://github.com/rebelytics/one-skill-to-rule-them-all"
+    },
+    {
+      "id": "ext-browser-scraping-agent-browser",
+      "name": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "category": "browser-scraping",
+      "source": "external",
+      "stars": 54352,
+      "description": "Vercel Labs 开源的 AI 智能体浏览器自动化命令行工具，支持无头/交互式网页操作与抓取。",
+      "tags": [
+        "GitHub 精选",
+        "浏览器自动化"
+      ],
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "install": "npx skills add https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "id": "ext-browser-scraping-firecrawl",
+      "name": "firecrawl",
+      "repo": "mendableai/firecrawl",
+      "category": "browser-scraping",
+      "source": "external",
+      "stars": null,
+      "description": "将任意网站和文档站高效抓取并清洗为适合 LLM/Agent 阅读的干净 Markdown。",
+      "tags": [
+        "GitHub 精选",
+        "网页抓取"
+      ],
+      "url": "https://github.com/mendableai/firecrawl",
+      "install": "npx skills add https://github.com/mendableai/firecrawl"
+    },
+    {
+      "id": "ext-deep-research-graphify",
+      "name": "graphify",
+      "repo": "Graphify-Labs/graphify",
+      "category": "deep-research",
+      "source": "external",
+      "stars": 154302,
+      "description": "把代码、文档和数据库结构转换为可查询的本地知识图谱，辅助深度调研与架构理解。",
+      "tags": [
+        "GitHub 精选",
+        "知识图谱"
+      ],
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "install": "npx skills add https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "id": "ext-deep-research-deer-flow",
+      "name": "deer-flow",
+      "repo": "bytedance/deer-flow",
+      "category": "deep-research",
+      "source": "external",
+      "stars": 85882,
+      "description": "字节跳动开源的深度研究智能体框架，结合沙箱、记忆和工具执行复杂研究与报告撰写。",
+      "tags": [
+        "GitHub 精选",
+        "深度研究"
+      ],
+      "url": "https://github.com/bytedance/deer-flow",
+      "install": "npx skills add https://github.com/bytedance/deer-flow"
+    },
+    {
+      "id": "ext-deep-research-academic-research-skills",
+      "name": "academic-research-skills",
+      "repo": "Imbad0202/academic-research-skills",
+      "category": "deep-research",
+      "source": "external",
+      "stars": 58867,
+      "description": "系统组织文献研究、论文写作、同行评审与修改流程的学术研究技能集合。",
+      "tags": [
+        "GitHub 精选",
+        "学术论文"
+      ],
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "install": "npx skills add https://github.com/Imbad0202/academic-research-skills"
+    },
+    {
+      "id": "ext-deep-research-scientific-agent-skills",
+      "name": "scientific-agent-skills",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "category": "deep-research",
+      "source": "external",
+      "stars": 58708,
+      "description": "面向科学研究任务的智能体技能与专业数据库资源集合。",
+      "tags": [
+        "GitHub 精选",
+        "科研"
+      ],
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "install": "npx skills add https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "ext-deep-research-nature-skills",
+      "name": "nature-skills",
+      "repo": "Yuan1z0825/nature-skills",
+      "category": "deep-research",
+      "source": "external",
+      "stars": 55326,
+      "description": "面向顶刊科研论文表达与科学绘图的智能体技能。",
+      "tags": [
+        "GitHub 精选",
+        "科研绘图"
+      ],
+      "url": "https://github.com/Yuan1z0825/nature-skills",
+      "install": "npx skills add https://github.com/Yuan1z0825/nature-skills"
+    },
+    {
+      "id": "ext-product-indie-archify",
+      "name": "archify",
+      "repo": "tt-a1i/archify",
+      "category": "product-indie",
+      "source": "external",
+      "stars": 100999,
+      "description": "将产品想法、规划文档或代码库快速转换为交互式架构图的智能体技能。",
+      "tags": [
+        "GitHub 精选",
+        "产品架构"
+      ],
+      "url": "https://github.com/tt-a1i/archify",
+      "install": "npx skills add https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "ext-product-indie-claude-marketing-research-skill",
+      "name": "claude-marketing-research-skill",
+      "repo": "ishwarjha/claude-marketing-research-skill",
+      "category": "product-indie",
+      "source": "external",
+      "stars": null,
+      "description": "面向创始人与独立开发者的市场调研 Skill：竞品格局、用户画像痛点与价值主张提炼。",
+      "tags": [
+        "GitHub 精选",
+        "用户画像"
+      ],
+      "url": "https://github.com/ishwarjha/claude-marketing-research-skill",
+      "install": "npx skills add https://github.com/ishwarjha/claude-marketing-research-skill"
+    },
+    {
+      "id": "ext-product-indie-stitch-skills",
+      "name": "stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "category": "product-indie",
+      "source": "external",
+      "stars": 13623,
+      "description": "Google Labs 开源的 Agent Skills 库，配合 Stitch MCP 快速完成产品原型与界面生成。",
+      "tags": [
+        "GitHub 精选",
+        "原型设计"
+      ],
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "install": "npx skills add https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "id": "ext-security-ops-security-audit-skill",
+      "name": "security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "category": "security-ops",
+      "source": "external",
+      "stars": 79311,
+      "description": "Cloudflare 开源的多阶段代码安全审计 Skill，引导智能体输出可核实的漏洞报告。",
+      "tags": [
+        "GitHub 精选",
+        "安全审计"
+      ],
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "install": "npx skills add https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "id": "ext-security-ops-reverse-skill",
+      "name": "reverse-skill",
+      "repo": "zhaoxuya520/reverse-skill",
+      "category": "security-ops",
+      "source": "external",
+      "stars": 45337,
+      "description": "面向授权渗透测试和逆向分析的智能体技能与工具路由集合。",
+      "tags": [
+        "GitHub 精选",
+        "逆向与渗透"
+      ],
+      "url": "https://github.com/zhaoxuya520/reverse-skill",
+      "install": "npx skills add https://github.com/zhaoxuya520/reverse-skill"
+    },
+    {
+      "id": "ext-security-ops-claude-bughunter",
+      "name": "Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "category": "security-ops",
+      "source": "external",
+      "stars": 26230,
+      "description": "85 个安全审计与红队测试 Skill、16 个斜杠命令，覆盖 24 类核心漏洞模式。",
+      "tags": [
+        "GitHub 精选",
+        "漏洞挖掘"
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "install": "npx skills add https://github.com/elementalsouls/Claude-BugHunter"
     }
   ]
 }
