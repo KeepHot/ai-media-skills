@@ -8,7 +8,8 @@
 ai-media-skills/
 ├── README.md
 ├── docs/
-│   └── skill-spec.md                # Skill 编写与维护规范
+│   ├── skill-spec.md                # Skill 编写与维护规范
+│   └── awesome-skills-catalog.md    # GitHub 高星自媒体 Skills 参考清单
 └── skills/
     ├── topic-research/              # 01. 热点追踪与选题策划
     │   └── SKILL.md
