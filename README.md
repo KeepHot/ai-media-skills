@@ -19,8 +19,9 @@ ai-media-skills/
     │   └── SKILL.md
     ├── distribution-adapt/          # 04. 一鱼多吃与多平台分发适配
     │   └── SKILL.md
-    └── analytics-review/            # 05. 数据复盘与爆款迭代
-        └── SKILL.md
+    ├── analytics-review/            # 05. 数据复盘与爆款迭代
+    │   └── SKILL.md
+    └── baoyu-*/                     # 来自 JimLiu/baoyu-skills 的 22 个扩展 Skill（MIT）
 ```
 
 ## 全流程协作链
