@@ -86,6 +86,30 @@
       "name": "安全审计与运维",
       "icon": "🛡️",
       "desc": "代码安全审计、漏洞挖掘、渗透测试与系统排障"
+    },
+    {
+      "id": "ai-dev",
+      "name": "AI 开发与 Agent",
+      "icon": "🤖",
+      "desc": "Prompt 工程、Agent 编排、MCP 开发、Eval 评测与 Token 优化"
+    },
+    {
+      "id": "investing",
+      "name": "投资与财报",
+      "icon": "📈",
+      "desc": "财报精读、估值模型、持仓复盘与投资纪律检查"
+    },
+    {
+      "id": "fitness",
+      "name": "健身与饮食",
+      "icon": "🏋️",
+      "desc": "周期化训练计划、TDEE 热量与蛋白质营养、体态改善"
+    },
+    {
+      "id": "travel",
+      "name": "旅行与攻略",
+      "icon": "✈️",
+      "desc": "顺路行程单、交通动线、美食避坑与行前清单"
     }
   ],
   "items": [
@@ -1346,6 +1370,126 @@
       ],
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "install": "npx skills add https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "id": "local-ai-agent-engineering",
+      "name": "ai-agent-engineering",
+      "repo": "KeepHot/ai-media-skills/ai-agent-engineering",
+      "category": "ai-dev",
+      "source": "builtin",
+      "stars": null,
+      "description": "AI 开发与 Agent 工程实践。用于设计 Prompt 架构、构建 MCP Server / Tool Calling、设计 Eval 评测集以及优化 Token 成本与延迟。",
+      "tags": [
+        "内置核心",
+        "AI 开发"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/ai-agent-engineering/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/ai-agent-engineering\" ~/.agents/skills/ai-agent-engineering"
+    },
+    {
+      "id": "ext-ai-dev-awesome-llm-apps",
+      "name": "awesome-llm-apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "category": "ai-dev",
+      "source": "external",
+      "stars": 145977,
+      "description": "AI 智能体、Agent Skills 与 RAG 应用的高星开源实战示例合集。",
+      "tags": [
+        "GitHub 精选",
+        "Agent / RAG"
+      ],
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "install": "npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps"
+    },
+    {
+      "id": "ext-ai-dev-caveman",
+      "name": "caveman",
+      "repo": "JuliusBrussee/caveman",
+      "category": "ai-dev",
+      "source": "external",
+      "stars": 123337,
+      "description": "通过精简表达与上下文压缩显著降低编程智能体 Token 消耗的 Skill。",
+      "tags": [
+        "GitHub 精选",
+        "Token 优化"
+      ],
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "install": "npx skills add https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "id": "ext-ai-dev-openviking",
+      "name": "OpenViking",
+      "repo": "volcengine/OpenViking",
+      "category": "ai-dev",
+      "source": "external",
+      "stars": 42946,
+      "description": "火山引擎开源的统一智能体记忆、知识检索与技能管理的上下文数据库。",
+      "tags": [
+        "GitHub 精选",
+        "Agent Memory"
+      ],
+      "url": "https://github.com/volcengine/OpenViking",
+      "install": "npx skills add https://github.com/volcengine/OpenViking"
+    },
+    {
+      "id": "ext-ai-dev-langfuse",
+      "name": "langfuse",
+      "repo": "langfuse/langfuse",
+      "category": "ai-dev",
+      "source": "external",
+      "stars": 37934,
+      "description": "跟踪、评估和改进大模型与智能体应用的开源可观测性与 Eval 平台。",
+      "tags": [
+        "GitHub 精选",
+        "LLM Eval"
+      ],
+      "url": "https://github.com/langfuse/langfuse",
+      "install": "npx skills add https://github.com/langfuse/langfuse"
+    },
+    {
+      "id": "local-investing-research",
+      "name": "investing-research",
+      "repo": "KeepHot/ai-media-skills/investing-research",
+      "category": "investing",
+      "source": "builtin",
+      "stars": null,
+      "description": "个人投资研究与财报分析。用于拆解上市公司财报、梳理商业模式与护城河、做估值敏感性分析并执行防情绪化交易的纪律检查。",
+      "tags": [
+        "内置核心",
+        "投资研究"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/investing-research/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/investing-research\" ~/.agents/skills/investing-research"
+    },
+    {
+      "id": "local-fitness-nutrition",
+      "name": "fitness-nutrition",
+      "repo": "KeepHot/ai-media-skills/fitness-nutrition",
+      "category": "fitness",
+      "source": "builtin",
+      "stars": null,
+      "description": "个人健身训练与饮食营养规划。用于制定周期化力量/有氧训练计划、计算 TDEE 与宏量营养素并追踪渐进超负荷与恢复状态。",
+      "tags": [
+        "内置核心",
+        "健身健康"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/fitness-nutrition/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/fitness-nutrition\" ~/.agents/skills/fitness-nutrition"
+    },
+    {
+      "id": "local-travel-planner",
+      "name": "travel-planner",
+      "repo": "KeepHot/ai-media-skills/travel-planner",
+      "category": "travel",
+      "source": "builtin",
+      "stars": null,
+      "description": "个人旅行规划与可执行攻略。用于按天数、预算、同行人与旅行节奏生成顺路不绕路的每日行程单、交通动线、美食与避坑清单。",
+      "tags": [
+        "内置核心",
+        "旅行攻略"
+      ],
+      "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/travel-planner/SKILL.md",
+      "install": "ln -s \"$(pwd)/skills/travel-planner\" ~/.agents/skills/travel-planner"
     }
   ]
 }
