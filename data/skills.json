@@ -1,7 +1,7 @@
 {
   "title": "My Skill Portal",
   "subtitle": "个人 AI Agent Skills 分类门户",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "categories": [
     {
       "id": "topic-research",
@@ -110,6 +110,12 @@
       "name": "旅行与攻略",
       "icon": "✈️",
       "desc": "顺路行程单、交通动线、美食避坑与行前清单"
+    },
+    {
+      "id": "academic-research",
+      "name": "科研与硕博",
+      "icon": "🎓",
+      "desc": "论文写作与润色、文献综述、科研绘图、LaTeX 与实验复现"
     }
   ],
   "items": [
@@ -1490,6 +1496,361 @@
       ],
       "url": "https://github.com/KeepHot/ai-media-skills/blob/main/skills/travel-planner/SKILL.md",
       "install": "ln -s \"$(pwd)/skills/travel-planner\" ~/.agents/skills/travel-planner"
+    },
+    {
+      "id": "ext-video-shorts-fredtalk",
+      "name": "FredTalk",
+      "repo": "njrhts2kvv-star/FredTalk",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 481,
+      "description": "口播视频制作 Skill、可检索 AI 动效库与 Remotion 审看流程（附在线视觉库 fred-fu.com/visual-library）",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/njrhts2kvv-star/FredTalk",
+      "install": "npx skills add https://github.com/njrhts2kvv-star/FredTalk"
+    },
+    {
+      "id": "ext-video-shorts-lemo-opuscar",
+      "name": "lemo-opuscar",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 22483,
+      "description": "用代码做片的风格工具箱（99 种现成风格 + 自定义），无需视频模型，完全由 Claude Code 生成代码化动效成片",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "install": "npx skills add https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+      "id": "ext-video-shorts-opus-video-skills",
+      "name": "opus-video-skills",
+      "repo": "tuzhechen2005/opus-video-skills",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 590,
+      "description": "用 Claude Code 以代码制作视频的技能合集，一 Skill 一风格，涵盖手绘动画、动态排版短视频（kinetic-typography reels）等",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/tuzhechen2005/opus-video-skills",
+      "install": "npx skills add https://github.com/tuzhechen2005/opus-video-skills"
+    },
+    {
+      "id": "ext-video-shorts-claude-animation-base",
+      "name": "ClaudeAnimationBase",
+      "repo": "JohnHeibel/ClaudeAnimationBase",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 3325,
+      "description": "用 Claude 制作手绘卡通动画的入门动效库：基于 p5.js + p5.brush，内置 Clawd 角色、31 种演绎情绪与模型指南",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+      "install": "npx skills add https://github.com/JohnHeibel/ClaudeAnimationBase"
+    },
+    {
+      "id": "ext-video-shorts-motion-explainer",
+      "name": "motion-explainer",
+      "repo": "jeszhou/motion-explainer",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 29,
+      "description": "AI 动效视频设计规则与可运行代码引擎，逐帧绘制画面并合成配乐，输出 30–60 秒竖版 9:16 或横版 16:9 动效短片",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/jeszhou/motion-explainer",
+      "install": "npx skills add https://github.com/jeszhou/motion-explainer"
+    },
+    {
+      "id": "ext-video-shorts-video-shotcraft",
+      "name": "video-shotcraft",
+      "repo": "Vincentwei1021/video-shotcraft",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 23333,
+      "description": "基于 Remotion 的电影级可编辑产品宣传片 Skill：内置 124 张镜头配方卡、150 个动效预览、节拍同步、音效设计与剪映导出",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "install": "npx skills add https://github.com/Vincentwei1021/video-shotcraft"
+    },
+    {
+      "id": "ext-video-shorts-video-talkcraft",
+      "name": "video-talkcraft",
+      "repo": "Vincentwei1021/video-talkcraft",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 2585,
+      "description": "面向口播解说视频的动效工作室 Skill：词级口播对齐、109 张动效配方卡、防 PPT 运镜系统与 Remotion 渲染",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/Vincentwei1021/video-talkcraft",
+      "install": "npx skills add https://github.com/Vincentwei1021/video-talkcraft"
+    },
+    {
+      "id": "ext-video-shorts-chengfeng-videocut-skills",
+      "name": "chengfeng-videocut-skills",
+      "repo": "Agentchengfeng/chengfeng-videocut-skills",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 3284,
+      "description": "用 Claude Code Skills 打造的 AI 视频剪辑 Agent，支持口播剪辑、去气口与自动化成片工作流",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+      "install": "npx skills add https://github.com/Agentchengfeng/chengfeng-videocut-skills"
+    },
+    {
+      "id": "ext-video-shorts-bang-motion",
+      "name": "bang-motion",
+      "repo": "bangtutorial/bang-motion",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 3180,
+      "description": "浏览器端动效图形 Agent Skill：片头、宣传片、动态排版与 5 种解说动效风格，单 index.html 输出",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/bangtutorial/bang-motion",
+      "install": "npx skills add https://github.com/bangtutorial/bang-motion"
+    },
+    {
+      "id": "ext-video-shorts-awesome-claude-video-skills",
+      "name": "awesome-claude-video-skills",
+      "repo": "zhuyansen/awesome-claude-video-skills",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 2980,
+      "description": "收录 180 个面向 Claude Code / Codex 的视频制作 Skills 与工具包，按类型分类并附安全评级（中英双语）",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "install": "npx skills add https://github.com/zhuyansen/awesome-claude-video-skills"
+    },
+    {
+      "id": "ext-video-shorts-awesome-seedance",
+      "name": "awesome-seedance",
+      "repo": "LearnPrompt/awesome-seedance",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 2679,
+      "description": "Seedance 2.5 / 2.0 实证提示词库，内置 1000+ 溯源案例与 80+ 可安装的 AI 视频 Skills",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/LearnPrompt/awesome-seedance",
+      "install": "npx skills add https://github.com/LearnPrompt/awesome-seedance"
+    },
+    {
+      "id": "ext-video-shorts-remocn",
+      "name": "remocn",
+      "repo": "Remocn/remocn",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 2018,
+      "description": "面向 Remotion 的生产级动效、转场、背景与场景组件库，支持 Agent Skill 直接组装成片",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/Remocn/remocn",
+      "install": "npx skills add https://github.com/Remocn/remocn"
+    },
+    {
+      "id": "ext-video-shorts-talking-video-skills",
+      "name": "talking-video-skills",
+      "repo": "paxon-yang/talking-video-skills",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 19,
+      "description": "AI 口播视频制作 Skill",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/paxon-yang/talking-video-skills",
+      "install": "npx skills add https://github.com/paxon-yang/talking-video-skills"
+    },
+    {
+      "id": "ext-academic-research-claude-scientific-skills",
+      "name": "claude-scientific-skills",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 58842,
+      "description": "全球最火的科研 Agent Skills 库：177 个验证过的科研技能 + 100+ 科学数据库，覆盖生物、化学、医学与药物研发",
+      "tags": [
+        "GitHub 精选",
+        "科研旗舰"
+      ],
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+      "install": "npx skills add https://github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "id": "ext-academic-research-ai-research-skills",
+      "name": "AI-Research-SKILLs",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 14894,
+      "description": "面向 AI 科研与算法工程的开源 Skill 库，覆盖论文复现、实验设计、模型训练与评测全流程",
+      "tags": [
+        "GitHub 精选",
+        "AI 科研"
+      ],
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "install": "npx skills add https://github.com/Orchestra-Research/AI-Research-SKILLs"
+    },
+    {
+      "id": "ext-academic-research-claude-prism",
+      "name": "claude-prism",
+      "repo": "delibae/claude-prism",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 1868,
+      "description": "离线优先的科研写作工作台：本地集成 LaTeX + Python + 100+ 科研 Skills",
+      "tags": [
+        "GitHub 精选",
+        "LaTeX"
+      ],
+      "url": "https://github.com/delibae/claude-prism",
+      "install": "npx skills add https://github.com/delibae/claude-prism"
+    },
+    {
+      "id": "ext-academic-research-awesome-scientific-skills",
+      "name": "Awesome-Scientific-Skills",
+      "repo": "InternScience/Awesome-Scientific-Skills",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 606,
+      "description": "上海人工智能实验室 InternScience 维护的开源科研 Agent Skills 精选合集",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/InternScience/Awesome-Scientific-Skills",
+      "install": "npx skills add https://github.com/InternScience/Awesome-Scientific-Skills"
+    },
+    {
+      "id": "ext-academic-research-academic-writing-skills-baha",
+      "name": "academic-writing-skills",
+      "repo": "bahayonghang/academic-writing-skills",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 572,
+      "description": "论文成稿后质检工具箱（5 个 Skill，支持 LaTeX / Typst / PDF）：格式校验、语法润色、去 AI 味、参考文献核查与审稿人视角审计",
+      "tags": [
+        "GitHub 精选",
+        "论文润色"
+      ],
+      "url": "https://github.com/bahayonghang/academic-writing-skills",
+      "install": "npx skills add https://github.com/bahayonghang/academic-writing-skills"
+    },
+    {
+      "id": "ext-academic-research-academic-writing-skills-wenyu",
+      "name": "academic-writing-skills (Journal)",
+      "repo": "WenyuChiou/academic-writing-skills",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 505,
+      "description": "严谨学术论文写作、修改与投稿 Skill，跨学科通用并支持按目标期刊定制规范",
+      "tags": [
+        "GitHub 精选",
+        "论文投稿"
+      ],
+      "url": "https://github.com/WenyuChiou/academic-writing-skills",
+      "install": "npx skills add https://github.com/WenyuChiou/academic-writing-skills"
+    },
+    {
+      "id": "ext-academic-research-modelviz-skill",
+      "name": "modelviz-skill",
+      "repo": "hrdZhu/modelviz-skill",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 317,
+      "description": "科研可视化绘图 Skill：内置上百个可复现科研图表模板，根据数据自动推荐图表类型与配色，稳定输出 PNG / SVG / PDF",
+      "tags": [
+        "GitHub 精选",
+        "科研绘图"
+      ],
+      "url": "https://github.com/hrdZhu/modelviz-skill",
+      "install": "npx skills add https://github.com/hrdZhu/modelviz-skill"
+    },
+    {
+      "id": "ext-academic-research-awesome-academic-research-skills",
+      "name": "awesome-academic-research-skills",
+      "repo": "kael-odin/awesome-academic-research-skills",
+      "category": "academic-research",
+      "source": "external",
+      "stars": 278,
+      "description": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜，持续收录 GitHub 优质科研 Skill",
+      "tags": [
+        "GitHub 精选"
+      ],
+      "url": "https://github.com/kael-odin/awesome-academic-research-skills",
+      "install": "npx skills add https://github.com/kael-odin/awesome-academic-research-skills"
+    },
+    {
+      "id": "ext-video-shorts-onetake",
+      "name": "onetake",
+      "repo": "feitangyuan/onetake",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 4562,
+      "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/feitangyuan/onetake",
+      "install": "npx skills add https://github.com/feitangyuan/onetake"
+    },
+    {
+      "id": "ext-video-shorts-mg-styles-15",
+      "name": "mg-styles-15",
+      "repo": "Vincentwei1021/mg-styles-15",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 4076,
+      "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "install": "npx skills add https://github.com/Vincentwei1021/mg-styles-15"
+    },
+    {
+      "id": "ext-video-shorts-wallstreet-explainer",
+      "name": "wallstreet-explainer",
+      "repo": "heychengc/wallstreet-explainer",
+      "category": "video-shorts",
+      "source": "external",
+      "stars": 1399,
+      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
+      "tags": [
+        "GitHub 精选",
+        "AI 动效库"
+      ],
+      "url": "https://github.com/heychengc/wallstreet-explainer",
+      "install": "npx skills add https://github.com/heychengc/wallstreet-explainer"
     }
   ]
 }
